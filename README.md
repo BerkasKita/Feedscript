@@ -99,7 +99,7 @@ Kode dasar
 ### FeedSitemapPro
 Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan dalam IndexedDB.
 Kode dasar
-```
+```javascript
 const pro = new FeedSitemapPro({
   maxResults: 150,
   order: "updated",
