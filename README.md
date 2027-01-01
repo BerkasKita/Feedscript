@@ -100,6 +100,31 @@ Kode dasar
 Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan dalam IndexedDB.
 Kode dasar
 ```
+const pro = new FeedSitemapPro({
+  maxResults: 150,
+  order: "updated",
+  cache: { enabled: true, ttl: 1000 * 60 * 60 } // cache 1 jam
+});
+
+pro.run("/feeds/posts/default", (posts, info) => {
+  console.log(`Ambil ${info.fetched}/${info.total} | cache=${info.fromCache} | lengkap=${info.complete}`);
+
+  let get_location = document.querySelector('.class_name');
+  let entry = posts;
+  let html = '';
+  entry.forEach(item => {
+    html += `<span>${item.title}</span><br>`;
+  });
+  if (get_location) {
+    if (entry.length === 0) {
+      get_location.innerHTML = `<span>No Post...</span>`;
+    } else {
+      get_location.innerHTML = html;
+    }
+  }
+  
+  console.log(posts);
+});
 ```
 
 ### FeedRandom
