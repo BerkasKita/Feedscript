@@ -69,9 +69,6 @@ start-index={Number}
 ```
 max-results={Number}
 ```
-contoh:
-```
-```
 > Catatan tambahan
 > + Gunakan HTTPS untuk semua URL.
 > + `alt=json` hanya diperlukan jika ingin respons dalam format JSON. Tanpanya, feed biasanya dikembalikan sebagai Atom/XML.
@@ -81,17 +78,41 @@ contoh:
 
 ## Sintaks
 ### FeedScript
-
-### FeedRandom
-
-### FeedRelated
-
-### FeedComments
-
-### FeedCommentsPlus
+Mengambil sebagian postingan, hanya bisa mengambil maksimal sesuai dengan yang diatur dalam settingan Feedscript, jika belum pernah setting makan default 100.
+```
+```
 
 ### FeedSitemap
+Mengambil seluruh postingan yang ada, bisa mengambil lebih dari 100.
+```
+```
 
 ### FeedSitemapPlus
+Versi lanjutan dari `FeedSitemap` dengan tambahan pengecekan ulang.
+```
+```
 
 ### FeedSitemapPro
+Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan dalam IndexedDB.
+```
+```
+
+### FeedRandom
+Mengambil postingan acak.
+```
+```
+
+### FeedRelated
+Mengambil postingan per category, cocok untuk related post.
+```
+```
+
+### FeedComments
+Mengambil komentar blogger.
+```
+```
+
+### FeedCommentsPlus
+Versi lanjutan dari `FeedComments` dengan beberapa fitur tambahan.
+```
+```
