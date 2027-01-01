@@ -12,12 +12,13 @@ http://BLOG_NAME.blogspot.com/feeds/posts/default?alt=json
 
 ### Mengambil postingan dengan ID tertentu
 ```
-https://BLOG_NAME.blogspot.com/feeds/posts/default/`POST_ID`
+https://BLOG_NAME.blogspot.com/feeds/posts/default/{POST_ID}
 ```
 Untuk format JSON
 ```
-https://BLOG_NAME.blogspot.com/feeds/posts/default/`POST_ID`?alt=json
+https://BLOG_NAME.blogspot.com/feeds/posts/default/{POST_ID}?alt=json
 ```
+> `POST_ID` perlu diganti dengan ID postingan.
 
 ### Halaman pencarian
 ```
