@@ -10,7 +10,7 @@ Untuk format JSON
 http://BLOG_NAME.blogspot.com/feeds/posts/default?alt=json
 ```
 
-### Mengambil postingan dengan ID tertentu
+### Mengambil postingan tertentu
 ```
 https://BLOG_NAME.blogspot.com/feeds/posts/default/{POST_ID}
 ```
@@ -42,6 +42,10 @@ https://BLOG_NAME.blogspot.com/feeds/comments/default?alt=json
 ```
 https://BLOG_NAME.blogspot.com/feeds/{POST_ID}/comments/default
 ```
+Untuk format JSON
+```
+https://BLOG_NAME.blogspot.com/feeds/{POST_ID}/comments/default?alt=json
+```
 
 > `POST_ID` perlu diganti dengan ID postingan.
 
@@ -50,26 +54,15 @@ https://BLOG_NAME.blogspot.com/feeds/{POST_ID}/comments/default
 ```
 &orderby=updated
 ```
-contoh:
-```
-```
 
 ### Berdasarkan Published
 ```
 &orderby=published
 ```
-contoh:
-```
-```
-
 
 ### Memulai feeds yang ditampilkan
 ```
 start-index={Number}
-```
-
-contoh:
-```
 ```
 
 ### Membatasi jumlah feeds yang ditampilkan
@@ -85,3 +78,20 @@ contoh:
 > + Saat menggabungkan parameter, gunakan `?` untuk parameter pertama dan `&` untuk parameter berikutnya.
 > + Nilai pencarian pada `q` sebaiknya di-URL encode misalnya, spasi ditulis sebagai `+` atau `%20`.
 > + `{Number}` ganti dengan angka.
+
+## Sintaks
+### FeedScript
+
+### FeedRandom
+
+### FeedRelated
+
+### FeedComments
+
+### FeedCommentsPlus
+
+### FeedSitemap
+
+### FeedSitemapPlus
+
+### FeedSitemapPro
