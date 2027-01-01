@@ -1,21 +1,39 @@
-# Panduan BloggerScript v1.2.0 Custom
-## Url Feed
+# Panduan FeedScript
+
+## Format yang disarankan
 ### Semua Postingan
 ```
 http://BLOG_NAME.blogspot.com/feeds/posts/default
 ```
-### Halaman Pencarian
+Untuk format JSON
 ```
-http://BLOG_NAME.blogspot.com/feeds/posts/default?q=Pencarian&alt=json
+http://BLOG_NAME.blogspot.com/feeds/posts/default?alt=json
 ```
-### Semua Komentar Blog
+
+### Halaman pencarian
+```
+http://BLOG_NAME.blogspot.com/feeds/posts/default?q={KUNCI_PENCARIAN}&alt=json
+```
+Contoh:
+```
+http://BLOG_NAME.blogspot.com/feeds/posts/default?q=belajar+blogger&alt=json
+```
+
+### Semua komentar blog
 ```
 https://BLOG_NAME.blogspot.com/feeds/comments/default
 ```
-### Komentar pada Postingan Tertentu
+Untuk format JSON
+```
+https://BLOG_NAME.blogspot.com/feeds/comments/default?alt=json
+```
+
+### Komentar pada postingan tertentu
 ```
 https://BLOG_NAME.blogspot.com/feeds/{POST_ID}/comments/default
 ```
+
+> `POST_ID` perlu diganti dengan ID postingan.
 
 ## Tambahakan url Feed
 ### Berdasarkan Update
