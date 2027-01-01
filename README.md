@@ -76,43 +76,52 @@ max-results={Number}
 > + Nilai pencarian pada `q` sebaiknya di-URL encode misalnya, spasi ditulis sebagai `+` atau `%20`.
 > + `{Number}` ganti dengan angka.
 
-## Sintaks
+## Cara menggunakan
 ### FeedScript
 Mengambil sebagian postingan, hanya bisa mengambil maksimal sesuai dengan yang diatur dalam settingan Feedscript, jika belum pernah setting makan default 100.
+
+Kode dasar
 ```
 ```
 
 ### FeedSitemap
 Mengambil seluruh postingan yang ada, bisa mengambil lebih dari 100.
+Kode dasar
 ```
 ```
 
 ### FeedSitemapPlus
 Versi lanjutan dari `FeedSitemap` dengan tambahan pengecekan ulang.
+Kode dasar
 ```
 ```
 
 ### FeedSitemapPro
 Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan dalam IndexedDB.
+Kode dasar
 ```
 ```
 
 ### FeedRandom
 Mengambil postingan acak.
+Kode dasar
 ```
 ```
 
 ### FeedRelated
 Mengambil postingan per category, cocok untuk related post.
+Kode dasar
 ```
 ```
 
 ### FeedComments
 Mengambil komentar blogger.
+Kode dasar
 ```
 ```
 
 ### FeedCommentsPlus
 Versi lanjutan dari `FeedComments` dengan beberapa fitur tambahan.
+Kode dasar
 ```
 ```
