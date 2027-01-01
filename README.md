@@ -1,6 +1,6 @@
 # Panduan FeedScript
 
-## Format yang disarankan
+## Format url feed blogger yang disarankan
 ### Semua Postingan
 ```
 http://BLOG_NAME.blogspot.com/feeds/posts/default
@@ -40,15 +40,38 @@ https://BLOG_NAME.blogspot.com/feeds/{POST_ID}/comments/default
 ```
 &orderby=updated
 ```
+contoh:
+```
+```
+
 ### Berdasarkan Published
 ```
 &orderby=published
 ```
+contoh:
+```
+```
+
+
 ### Memulai feeds yang ditampilkan
 ```
 start-index={Number}
 ```
+
+contoh:
+```
+```
+
 ### Membatasi jumlah feeds yang ditampilkan
 ```
 max-results={Number}
 ```
+contoh:
+```
+```
+> Catatan tambahan
+> + Gunakan HTTPS untuk semua URL.
+> + `alt=json` hanya diperlukan jika ingin respons dalam format JSON. Tanpanya, feed biasanya dikembalikan sebagai Atom/XML.
+> + Saat menggabungkan parameter, gunakan `?` untuk parameter pertama dan `&` untuk parameter berikutnya.
+> + Nilai pencarian pada `q` sebaiknya di-URL encode misalnya, spasi ditulis sebagai `+` atau `%20`.
+> + `{Number}` ganti dengan angka.
