@@ -1,13 +1,22 @@
 # Panduan FeedScript
 
 ## Format url feed blogger yang disarankan
-### Semua Postingan
+### Semua postingan
 ```
 http://BLOG_NAME.blogspot.com/feeds/posts/default
 ```
 Untuk format JSON
 ```
 http://BLOG_NAME.blogspot.com/feeds/posts/default?alt=json
+```
+
+### Mengambil postingan dengan ID tertentu
+```
+https://BLOG_NAME.blogspot.com/feeds/posts/default/`POST_ID`
+```
+Untuk format JSON
+```
+https://BLOG_NAME.blogspot.com/feeds/posts/default/`POST_ID`?alt=json
 ```
 
 ### Halaman pencarian
