@@ -100,30 +100,57 @@ Kode dasar
 Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan dalam IndexedDB.
 Kode dasar
 ```javascript
-const pro = new FeedSitemapPro({
+const feeds = new FeedSitemapPro({
   maxResults: 150,
-  order: "updated",
+  order: "updated", // updated or published
   cache: { enabled: true, ttl: 1000 * 60 * 60 } // cache 1 jam
 });
 
-pro.run("/feeds/posts/default", (posts, info) => {
+feeds.run("/feeds/posts/default", (posts, info) => {
   console.log(`Ambil ${info.fetched}/${info.total} | cache=${info.fromCache} | lengkap=${info.complete}`);
 
-  let get_location = document.querySelector('.class_name');
-  let entry = posts;
-  let html = '';
-  entry.forEach(item => {
-    html += `<span>${item.title}</span><br>`;
-  });
-  if (get_location) {
-    if (entry.length === 0) {
-      get_location.innerHTML = `<span>No Post...</span>`;
-    } else {
-      get_location.innerHTML = html;
-    }
-  }
-  
   console.log(posts);
+  
+});
+```
+
+Contoh:
+```html
+<div class="test_feed" data-label="Series"></div>
+```
+> + `data-label` isi dengan label.
+> + `data-label` bisa diisi dan bisa juga dihapus.
+
+```javascript
+const custom_post = new FeedSitemapPro({
+  maxResults: 150,
+  order: "updated", // updated or published
+  cache: { enabled: true, ttl: 1000 * 60 * 60 } // cache 1 jam
+});
+const run_custom_post = () => {
+  let get_location = document.querySelector('.test_feed');
+  if (get_location) {
+    let label = get_location.dataset.label || false;
+    custom_post.run(`/feeds/posts/default${label == false ? '' : `/-/${label}`}`, (posts, info) => {
+      console.log(`Ambil ${info.fetched}/${info.total} | cache=${info.fromCache} | lengkap=${info.complete}`);
+      let entry = posts;
+      console.log(posts);
+      let html = '';
+      entry.forEach(item => {
+        html += `<span>${item.title}</span><br>`;
+      });
+      
+      if (entry.length === 0) {
+        get_location.innerHTML = `<span>No Post...</span>`;
+      } else {
+        get_location.innerHTML = html;
+      }
+      
+    });
+  }
+};
+document.addEventListener('DOMContentLoaded', () => {
+  run_custom_post();
 });
 ```
 
