@@ -10,6 +10,15 @@ Untuk format JSON
 http://BLOG_NAME.blogspot.com/feeds/posts/default?alt=json
 ```
 
+### Semua postingan berdasarkan label(category)
+```
+http://BLOG_NAME.blogspot.com/feeds/posts/default/-/{LABEL_NAME}
+```
+Untuk format JSON
+```
+http://BLOG_NAME.blogspot.com/feeds/posts/default/-/{LABEL_NAME}?alt=json
+```
+
 ### Mengambil postingan tertentu
 ```
 https://BLOG_NAME.blogspot.com/feeds/posts/default/{POST_ID}
@@ -118,8 +127,8 @@ Contoh:
 ```html
 <div class="test_feed" data-label="Series"></div>
 ```
-> + `data-label` isi dengan label.
-> + `data-label` bisa diisi dan bisa juga dihapus.
+> + `data-label` bisa diisi dengan nama label jika ingin berdasarkan label tertentu.
+> + `data-label` bisa diisi atu bisa juga dihapus.
 
 ```javascript
 const custom_post = new FeedSitemapPro({
