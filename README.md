@@ -96,17 +96,29 @@ Kode dasar
 ### FeedSitemap
 Mengambil seluruh postingan yang ada, bisa mengambil lebih dari 100.
 Kode dasar
-```
-```
+```javascript
+const feeds = new FeedSitemap({
+  order: "updated",
+});
+
+feeds.run("/feeds/posts/default", (posts, info) => {
+  console.log(posts);
+});
 
 ### FeedSitemapPlus
 Versi lanjutan dari `FeedSitemap` dengan tambahan pengecekan ulang.
 Kode dasar
 ```
+const feeds = new FeedSitemapPlus({
+  order: "updated",
+});
+feeds.run("/feeds/posts/default", (posts) => {
+  console.log(posts);
+});
 ```
 
 ### FeedSitemapPro
-Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan dalam IndexedDB.
+Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan sementar dalam IndexedDB.
 Kode dasar
 ```javascript
 const feeds = new FeedSitemapPro({
