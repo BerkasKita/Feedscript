@@ -98,7 +98,9 @@ Mengambil seluruh postingan yang ada, bisa mengambil lebih dari 100.
 Kode dasar
 ```javascript
 const feeds = new FeedSitemap({
-  order: "updated",
+  noImage: "URL_No_Thumbnail",
+  sizeImage: "s320",
+  order: "updated"
 });
 
 feeds.run("/feeds/posts/default", (posts, info) => {
@@ -110,7 +112,9 @@ Versi lanjutan dari `FeedSitemap` dengan tambahan pengecekan ulang.
 Kode dasar
 ```javascript
 const feeds = new FeedSitemapPlus({
-  order: "updated",
+  noImage: "URL_No_Thumbnail",
+  sizeImage: "s320",
+  order: "updated"
 });
 feeds.run("/feeds/posts/default", (posts) => {
   console.log(posts);
@@ -122,6 +126,8 @@ Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengeceka
 Kode dasar
 ```javascript
 const feeds = new FeedSitemapPro({
+  noImage: "URL_No_Thumbnail",
+  sizeImage: "s320",
   maxResults: 150,
   order: "updated", // updated or published
   cache: { enabled: true, ttl: 1000 * 60 * 60 } // cache 1 jam
@@ -144,6 +150,8 @@ Contoh:
 
 ```javascript
 const custom_post = new FeedSitemapPro({
+  noImage: "URL_No_Thumbnail",
+  sizeImage: "s320",
   maxResults: 150,
   order: "updated", // updated or published
   cache: { enabled: true, ttl: 1000 * 60 * 60 } // cache 1 jam
