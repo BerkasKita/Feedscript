@@ -107,7 +107,7 @@ feeds.run("/feeds/posts/default", (posts, info) => {
   console.log(posts);
 });
 ```
-Hasil:
+Hasil jika dalam bentuk array:
 ```javascript
 {
   "id": "ID_POST",
@@ -148,6 +148,33 @@ feeds.run("/feeds/posts/default", (posts) => {
   console.log(posts);
 });
 ```
+Hasil jika dalam bentuk array:
+```javascript
+{
+  "id": "ID_POST",
+  "title": "JUDUL_POST",
+  "link": "LINK_POST",
+  "enclosure": [
+    {
+      "href": "URL_enclosure",
+      "type": "TYPE_enclosure"
+    }
+    ...
+  ],
+  "image": "URL_IMG_POST",
+  "label": ["Label_1","Label_2","Label_3",...],
+  "date": "WAKTU",
+  "comment": "JUMLAH_KOMENTAR",
+  "published": "TANGGAL_POST_ISO",
+  "updated": "TANGGAL_POST_UPDATE_ISO",
+  "content": "ISI_POST_DALAM_FORMAT_HTML",
+  "author": {
+    "name": "NAMA_AUHOR",
+    "url": "URL_AUTHOR",
+    "image": "URL_GAMBAR_PROFIL"
+  }
+}
+```
 
 ### FeedSitemapPro
 Versi lanjutan dari `FeedSitemap` dan `FeedSitemapPro` dengan tambahan pengecekan ulang dan data feed akan disimpan sementar dalam IndexedDB.
@@ -167,6 +194,33 @@ feeds.run("/feeds/posts/default", (posts, info) => {
   console.log(posts);
   
 });
+```
+Hasil jika dalam bentuk array:
+```javascript
+{
+  "id": "ID_POST",
+  "title": "JUDUL_POST",
+  "link": "LINK_POST",
+  "enclosure": [
+    {
+      "href": "URL_enclosure",
+      "type": "TYPE_enclosure"
+    }
+    ...
+  ],
+  "image": "URL_IMG_POST",
+  "label": ["Label_1","Label_2","Label_3",...],
+  "date": "WAKTU",
+  "comment": "JUMLAH_KOMENTAR",
+  "published": "TANGGAL_POST_ISO",
+  "updated": "TANGGAL_POST_UPDATE_ISO",
+  "content": "ISI_POST_DALAM_FORMAT_HTML",
+  "author": {
+    "name": "NAMA_AUHOR",
+    "url": "URL_AUTHOR",
+    "image": "URL_GAMBAR_PROFIL"
+  }
+}
 ```
 
 Contoh:
