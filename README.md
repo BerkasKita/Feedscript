@@ -108,7 +108,7 @@ feeds.run("/feeds/posts/default", (posts, info) => {
 ### FeedSitemapPlus
 Versi lanjutan dari `FeedSitemap` dengan tambahan pengecekan ulang.
 Kode dasar
-```
+```javascript
 const feeds = new FeedSitemapPlus({
   order: "updated",
 });
@@ -140,7 +140,7 @@ Contoh:
 <div class="test_feed" data-label="Series"></div>
 ```
 > + `data-label` bisa diisi dengan nama label jika ingin berdasarkan label tertentu.
-> + `data-label` bisa diisi atu bisa juga dihapus.
+> + `data-label` bisa diisi atau bisa juga dihapus.
 
 ```javascript
 const custom_post = new FeedSitemapPro({
